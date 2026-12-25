@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Strada — Unofficial PC Port</title>
+  <style>
+    :root {
+      --bg: #0f131a;
+      --card: #181f2c;
+      --text: #eef2f7;
+      --muted: #aab6c8;
+      --accent: #3b82f6;
+      --accent-hover: #2563eb;
+      --border: #2a3548;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 24px;
+    }
+
+    .container {
+      max-width: 780px;
+      margin: 40px auto;
+      background-color: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 32px;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+    }
+
+    h1 {
+      margin-top: 0;
+      font-size: 2rem;
+      letter-spacing: -0.02em;
+    }
+
+    .subtitle {
+      color: var(--muted);
+      margin-top: -8px;
+      margin-bottom: 24px;
+    }
+
+    .download-box {
+      background: rgba(59, 130, 246, 0.08);
+      border: 1px solid rgba(59, 130, 246, 0.35);
+      border-radius: 10px;
+      padding: 20px;
+      margin-bottom: 28px;
+    }
+
+    .btn {
+      display: inline-block;
+      background-color: var(--accent);
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 600;
+      padding: 12px 22px;
+      border-radius: 8px;
+      margin-top: 10px;
+      transition: background-color 0.2s ease;
+    }
+
+    .btn:hover {
+      background-color: var(--accent-hover);
+    }
+
+    .notice {
+      border-top: 1px solid var(--border);
+      padding-top: 20px;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .notice strong {
+      color: var(--text);
+    }
+
+    a {
+      color: #93c5fd;
+    }
+
+    code {
+      background: rgba(255, 255, 255, 0.07);
+      padding: 2px 6px;
+      border-radius: 5px;
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <h1>Strada — PC Port</h1>
+    <p class="subtitle">Unofficial PC build &amp; download page</p>
+
+    <section class="download-box">
+      <strong>Download PC Build</strong>
+      <p>
+        PC port package prepared by <strong>beratcicek338-oss</strong> (~3 hours of porting and packaging work).
+      </p>
+      <a class="btn" href="https://github.com/beratcicek338-oss/strada-pc-port/releases/download/v1.0/BURAYA_DOSYA_ADINI_YAZ" download>Download Package</a>
+    </section>
+
+    <section class="notice">
+      <p>
+        <strong>Attribution &amp; Disclaimer:</strong> This build is an unofficial PC port prepared by
+        <strong>beratcicek338-oss</strong> (approx. 3 hours of porting and packaging work) from
+        <a href="https://github.com/Leonxlnx/Strada" target="_blank" rel="noopener noreferrer">Leonxlnx/Strada</a>
+        under the terms of the <strong>MIT License</strong>. All original game credit and rights remain with
+        <strong>Leonxlnx</strong> and upstream contributors, and the original copyright and license notices are preserved.
+        This is not an official release or endorsement by the original author.
+      </p>
+    </section>
+  </main>
+</body>
+</html>
